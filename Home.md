@@ -1,4 +1,3 @@
-Welcome to the HOA-StormReadyAI wiki!
 # SunReady.AI HOA Strategy: Executive Synopsis
 
 ## The Vision
