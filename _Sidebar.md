@@ -2,6 +2,6 @@
 - [Home](Home)
 - [How It Works](How-It-Works)
 - [FAQ](FAQ)
-- [Pilot Program](Pilot-Program)
+- [Scan-to-Trust](Scan-to-Trust)
 - [Contribute](Contribute)
 - [Contact](Contact)
