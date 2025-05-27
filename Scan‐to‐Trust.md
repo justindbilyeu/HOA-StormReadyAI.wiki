@@ -152,8 +152,8 @@ We are now seeking:
 ## Contact
 
 **SunReady.AI – StormShield Team**  
-Email: contact@sunready.ai  
-Web: [https://github.com/<your-username>/stormshield-hoa-site](#)
+Email: justinb@txchoiceroofing.com  
+Web: [https://github.com/justindbilyeu/HOA-StormReadyAI](#)
 
 ---
 
