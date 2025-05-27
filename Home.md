@@ -128,6 +128,27 @@ StormShield is our **premium post-storm concierge system**—a protective respon
 
 ---
 
+# HOA StormReadyAI: QR Badge Verification  
+
+## Problem: Post-Storm Chaos  
+[Short bullet list of issues: fraud, unverified contractors, etc.]  
+
+## Solution: Trust at a Scan  
+[Flowchart: Homeowner scans → API checks → "Verified" screen.]  
+
+## How It Works  
+1. **For Contractors**: Apply through HOA, get badge.  
+2. **For HOAs**: Approve vendors, manage access.  
+3. **For Homeowners**: Scan to verify.  
+
+## Technical Details  
+- QR Type: Dynamic (expires if revoked).  
+- Data: Role, company, authorization status (no personal info).  
+
+## Get Involved  
+- HOAs: [Apply for Pilot].  
+- Contractors: [Join Verified Network].
+
 ## Messaging to HOA Boards
 
 > “Storms are inevitable. Chaos isn’t.  
