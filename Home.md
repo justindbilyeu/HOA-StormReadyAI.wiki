@@ -84,3 +84,8 @@ By leveraging drone tech, AI inspections, and HOA collaboration, we are:
 We’re rewriting the playbook for what HOAs can achieve.
 
 > **Join us. Build a storm-ready, future-proof neighborhood—together.**
+## Connect With Us
+
+- **Follow on X**: Stay updated on SunReady.AI’s progress ([@SunReadyAI](https://x.com/SunReadyAI)).
+- **Contribute**: Share ideas or join our mission via [GitHub Issues](https://github.com/justindbilyeu/HOA-StormReadyAI/issues).
+- **Contact**: Reach out at [contact@sunready.ai](#contact) for partnerships or pilots.
